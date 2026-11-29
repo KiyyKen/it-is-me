@@ -412,7 +412,25 @@
         </div>
       </article>
 
-      <article class="proj">
+            <article class="proj">
+        <div class="proj-media"><img src="assets/projects/wazuh.webp" alt="Wazuh alert details for a Windows brute force, mapped to MITRE ATT&amp;CK T1110" loading="lazy"></div>
+        <div class="proj-body">
+          <h3>Wazuh SIEM Homelab</h3>
+          <p>Personal SOC practice lab: Wazuh SIEM with a Windows endpoint and a Kali attacker, five attack simulations, and a report for each one down to the log fields.</p>
+          <ul>
+            <li>Detected brute force, a backdoor admin account, base64 PowerShell, file changes and SSH brute force</li>
+            <li>Documented 3 blind spots, including an Nmap scan that raised no alert</li>
+            <li>Proved 9 suspicious PowerShell alerts were false positives from Wazuh's own SCA module</li>
+          </ul>
+          <div class="stack"><span>Wazuh</span><span>Windows Event Log</span><span>Kali Linux</span><span>MITRE ATT&amp;CK</span></div>
+          <div class="proj-links">
+            <a href="assets/slides/wazuh-homelab.pdf" target="_blank" rel="noopener">Slides (PDF) ↗</a>
+            <a href="https://github.com/KiyyKen/wazuh-homelab" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+      </article>
+
+<article class="proj">
         <div class="proj-media"><img src="assets/projects/sentinel.webp" alt="Sentinel dashboard: open alerts by status and severity" loading="lazy"></div>
         <div class="proj-body">
           <h3>Sentinel</h3>
@@ -661,7 +679,7 @@
     { html: 'ariyan: computer science', delay: 450},
     { html: '', delay: 550},
     { html: '<span class="dim">$</span> ./run --module=development', delay: 900},
-    { html: '<span class="tag">[BUILD]</span> laravel + node + typescript <span class="ok">✓ 8 projects shipped</span>', delay: 1350},
+    { html: '<span class="tag">[BUILD]</span> laravel + node + typescript <span class="ok">✓ 9 projects shipped</span>', delay: 1350},
     { html: '', delay: 1450},
     { html: '<span class="dim">$</span> ./run --module=security', delay: 1800},
     { html: '<span class="tag">[SECURE]</span> soc analyst path <span class="ok">● active</span>', delay: 2250},
